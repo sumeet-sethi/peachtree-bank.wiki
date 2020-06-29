@@ -1,4 +1,4 @@
-# Backbase Front End Assignment: Make A Transaction
+# Front End Assignment: Make A Transaction
 
 ## Assignment Purpose
 
